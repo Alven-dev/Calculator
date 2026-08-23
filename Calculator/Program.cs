@@ -11,6 +11,7 @@ Console.WriteLine("What do you want to do?");
 Console.WriteLine("[A]dd numbers");
 Console.WriteLine("[S]ubtract numbers");
 Console.WriteLine("[M]ultiply numbers");
+Console.WriteLine("[D]ivide numbers");
 
 char choice = Console.ReadKey(true).KeyChar;
 choice = char.ToLower(choice);
@@ -29,6 +30,18 @@ else if (choice == 'm')
 {
     int result = firstNumber * secondNumber;
     Console.WriteLine($"\n{firstNumber} * {secondNumber} = {result}");
+}
+else if (choice == 'd')
+{
+    if ( secondNumber == 0)
+    {
+        Console.WriteLine("\nCannot divide by zero.");
+    }
+    else
+    {
+        double result = (double)firstNumber / secondNumber;
+        Console.WriteLine($"\n{firstNumber} / {secondNumber} = {result}");
+    }
 }
 else
 {
