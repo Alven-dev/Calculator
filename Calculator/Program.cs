@@ -9,9 +9,15 @@ while (!int.TryParse(firstInput, out firstNumber))
     firstInput = Console.ReadLine();
 }
 
-    Console.WriteLine("Input your second number:");
-    string secondInput = Console.ReadLine();
-    int secondNumber = int.Parse(secondInput);
+Console.WriteLine("Input your second number:");
+int secondNumber;
+string secondInput = Console.ReadLine();
+
+while (!int.TryParse(secondInput, out secondNumber))
+{
+    Console.WriteLine("This is not a number. Try again:");
+    secondInput = Console.ReadLine();
+}
 
 
     Console.WriteLine("What do you want to do?");
